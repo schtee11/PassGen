@@ -1,0 +1,17 @@
+{
+  "name": "Secure Password Generator",
+  "short_name": "PassGen",
+  "description": "Generate cryptographically secure passwords offline",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#6c5ce7",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
